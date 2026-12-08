@@ -245,3 +245,5 @@ every command is decided on a status received after it and sends its
 toggles one at a time, each after a status showed the previous one;
 temperatures are always shown in °C; the filter cycle settings, the clock,
 the fault log and the UDP discovery are not used.
+
+Balboa and its logo are trademarks of Balboa Water Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by Balboa Water Group.

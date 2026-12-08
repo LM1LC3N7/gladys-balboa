@@ -121,3 +121,5 @@ let Gladys turn them off.
 Everything stays on your local network. No account, no cloud, no password.
 The MAC address of the module is the identifier of the device in Gladys; it
 is never written in the logs.
+
+Balboa and its logo are trademarks of Balboa Water Group. This integration is unofficial and is not affiliated with, endorsed or sponsored by Balboa Water Group.

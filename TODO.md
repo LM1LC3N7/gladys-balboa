@@ -50,6 +50,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; https://www.balboawater.com/trademarks/ only sets rules for sites that sell Balboa products, no ban on naming the service; logo from the site header https://www.balboawater.com/wp-content/uploads/2025/08/Balboa_logo_01.svg (dark card)
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag (`ghcr.io/lm1lc3n7/gladys-balboa:0.1.0`);
   the first patch release gives 0.1.1. `test/manifest.test.js` checks the four

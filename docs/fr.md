@@ -128,3 +128,5 @@ l'allumage de l'éclairage »** pour que Gladys puisse seulement l'éteindre.
 Tout reste sur votre réseau local. Pas de compte, pas de cloud, pas de mot
 de passe. L'adresse MAC du module sert d'identifiant à l'appareil dans
 Gladys ; elle n'est jamais écrite dans les journaux.
+
+Balboa et son logo sont des marques de Balboa Water Group. Cette intégration est non officielle, sans lien avec Balboa Water Group ni approuvée par Balboa Water Group.
